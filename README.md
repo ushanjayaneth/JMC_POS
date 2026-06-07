@@ -1,1 +1,1 @@
-# JMC_POS
+# Janith-mobile-POS
